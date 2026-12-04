@@ -1,0 +1,29 @@
+# Python virtual environments & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables & credentials (never commit secrets)
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# Temporary test data & backup artifacts
+ShellScripts/outputs/test_backups/
+tmp/
+*.tmp
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
