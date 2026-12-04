@@ -1,0 +1,17 @@
+﻿=== Windows Version (cmd /c ver) ===
+
+Microsoft Windows [Version 10.0.26300.10075]
+=== Node.js os module hardware/OS summary ===
+{
+  "platform": "win32",
+  "type": "Windows_NT",
+  "release": "10.0.26300",
+  "version": "Windows 11 Home Single Language",
+  "arch": "x64",
+  "hostname": "LAPTOP-LM4LG10V",
+  "user": "Raaj",
+  "logicalCPUs": 16,
+  "cpuModel": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "totalMemGB": 23.64,
+  "freeMemGB": 11.82
+}

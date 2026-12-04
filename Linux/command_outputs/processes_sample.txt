@@ -1,0 +1,8 @@
+﻿
+ProcessName   Id MemMB
+-----------   -- -----
+powershell  3852 86.34
+Idle           0  0.01
+
+
+

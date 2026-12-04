@@ -1,0 +1,50 @@
+﻿{
+  "VMware Network Adapter VMnet1": [
+    {
+      "family": "IPv6",
+      "internal": false,
+      "cidr": "non-loopback IPv6 present"
+    },
+    {
+      "family": "IPv4",
+      "internal": false,
+      "cidr": "non-loopback IPv4 present"
+    }
+  ],
+  "VMware Network Adapter VMnet8": [
+    {
+      "family": "IPv6",
+      "internal": false,
+      "cidr": "non-loopback IPv6 present"
+    },
+    {
+      "family": "IPv4",
+      "internal": false,
+      "cidr": "non-loopback IPv4 present"
+    }
+  ],
+  "Wi-Fi": [
+    {
+      "family": "IPv6",
+      "internal": false,
+      "cidr": "non-loopback IPv6 present"
+    },
+    {
+      "family": "IPv4",
+      "internal": false,
+      "cidr": "non-loopback IPv4 present"
+    }
+  ],
+  "Loopback Pseudo-Interface 1": [
+    {
+      "family": "IPv6",
+      "internal": true,
+      "cidr": "::1/128"
+    },
+    {
+      "family": "IPv4",
+      "internal": true,
+      "cidr": "127.0.0.1/8"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+﻿
+Name DriveType DriveFormat TotalGB UsedGB FreeGB
+---- --------- ----------- ------- ------ ------
+C:\      Fixed NTFS         651.87 244.72 407.15
+D:\      Fixed NTFS            300   74.1  225.9
+
+
+

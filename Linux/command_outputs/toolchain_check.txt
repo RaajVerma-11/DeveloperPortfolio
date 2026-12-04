@@ -1,0 +1,15 @@
+﻿=== node --version ===
+v26.13.1
+=== curl.exe --version ===
+curl 8.23.0 (Windows) libcurl/8.23.0 Schannel zlib/1.3.2 WinIDN WinLDAP
+Release-Date: 2026-10-14
+=== ssh -V ===
+OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2
+=== git --version ===
+git: not installed / not in PATH
+=== python --version ===
+python: unavailable (WindowsApps stub cannot be accessed; Python is not installed)
+=== bash --version ===
+bash: not installed / not in PATH
+=== wsl.exe -l ===
+Windows Subsystem for Linux (WSL) is not installed.

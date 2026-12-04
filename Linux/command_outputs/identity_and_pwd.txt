@@ -1,0 +1,6 @@
+﻿=== whoami ===
+laptop-lm4lg10v\raaj
+=== hostname ===
+LAPTOP-LM4LG10V
+=== pwd ===
+C:\Users\Raaj\.gemini\antigravity\scratch\DeveloperPortfolio
