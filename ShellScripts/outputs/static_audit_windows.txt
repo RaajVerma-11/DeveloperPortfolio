@@ -1,0 +1,6 @@
+ShellScripts Static Audit (Windows Host - No Bash Installed)
+Timestamp: 2026-12-04T17:50:50.463Z
+
+system_info.sh: size=2348B, lines=69, shebang=#!/usr/bin/env bash, crlf=false
+backup.sh: size=3326B, lines=106, shebang=#!/usr/bin/env bash, crlf=false
+file_organizer.sh: size=3123B, lines=106, shebang=#!/usr/bin/env bash, crlf=false

@@ -1,0 +1,30 @@
+STATUS: PENDING LINUX / WSL2 / GIT BASH EXECUTION
+
+Reason:
+This project was authored on Windows 11 Home Single Language (LAPTOP-LM4LG10V) where
+neither bash, WSL, MSYS2, nor Git Bash is currently installed (verified in
+../../Linux/command_outputs/toolchain_check.txt). Therefore, bash -n syntax
+validation and live Bash execution could not be run on this host, and no fake
+script outputs have been fabricated.
+
+Once you open a Linux terminal, Ubuntu (WSL2), or Git Bash, run the following
+commands from DeveloperPortfolio/ShellScripts/ to validate, test with safe
+temporary data, and record genuine outputs:
+
+1. Make scripts executable and check syntax:
+   chmod +x system_info.sh backup.sh file_organizer.sh
+   bash -n system_info.sh && bash -n backup.sh && bash -n file_organizer.sh
+
+2. Run system_info.sh:
+   ./system_info.sh | tee outputs/system_info_output.txt
+
+3. Test backup.sh with safe temporary test data:
+   mkdir -p /tmp/capstone_backup_src
+   echo "Sample capstone test file" > /tmp/capstone_backup_src/test.txt
+   ./backup.sh /tmp/capstone_backup_src /tmp/capstone_backups | tee outputs/backup_output.txt
+   ./backup.sh /tmp/does_not_exist 2>&1 | tee -a outputs/backup_output.txt
+
+4. Test file_organizer.sh with safe temporary test data:
+   mkdir -p /tmp/capstone_messy/txt
+   touch /tmp/capstone_messy/notes.txt /tmp/capstone_messy/txt/notes.txt /tmp/capstone_messy/app.py /tmp/capstone_messy/README
+   ./file_organizer.sh /tmp/capstone_messy | tee outputs/file_organizer_output.txt
